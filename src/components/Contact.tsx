@@ -43,20 +43,21 @@ export default function Contact() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-12 w-full pt-16 border-t border-white/10">
-              <div className="flex flex-col items-center gap-4">
-                <Phone className="w-8 h-8 text-primary" />
+              <a href="tel:+351933503103" className="flex flex-col items-center gap-4 group/tel hover:opacity-90 transition-opacity">
+                <Phone className="w-8 h-8 text-primary group-hover/tel:scale-110 transition-transform" />
                 <div className="text-center">
                   <p className="text-[10px] text-gray-500 uppercase tracking-widest font-black mb-1">Ligue-nos</p>
-                  <p className="text-xl font-black tracking-tight">+351 933 503 103</p>
+                  <p className="text-xl font-black tracking-tight group-hover/tel:text-primary transition-colors">+351 933 503 103</p>
+                  <p className="text-[9px] text-gray-500 uppercase tracking-wider font-semibold mt-1">(Chamada para a rede móvel nacional)</p>
                 </div>
-              </div>
-              <div className="flex flex-col items-center gap-4">
-                <Mail className="w-8 h-8 text-primary" />
+              </a>
+              <a href="mailto:info.renewgarage@gmail.com" className="flex flex-col items-center gap-4 group/mail hover:opacity-90 transition-opacity">
+                <Mail className="w-8 h-8 text-primary group-hover/mail:scale-110 transition-transform" />
                 <div className="text-center">
                   <p className="text-[10px] text-gray-500 uppercase tracking-widest font-black mb-1">Email</p>
-                  <p className="text-xl font-black tracking-tight italic">INFO.RENEWGARAGE@GMAIL.COM</p>
+                  <p className="text-xl font-black tracking-tight italic group-hover/mail:text-primary transition-colors">INFO.RENEWGARAGE@GMAIL.COM</p>
                 </div>
-              </div>
+              </a>
               <a 
                 href="https://www.google.com/maps/dir//Renew+Garage,+Parque+empresarial+de+tavira-+lote+117,+8800-218+Tavira/@37.1381989,-7.6746362,17z/data=!4m16!1m7!3m6!1s0xd100569b2d522e1:0xc38723f4c039838b!2sRenew+Garage!8m2!3d37.1381947!4d-7.6720613!16s%2Fg%2F11yzdtp466!4m7!1m0!1m5!1m1!1s0xd100569b2d522e1:0xc38723f4c039838b!2m2!1d-7.6720613!2d37.1381947?entry=ttu&g_ep=EgoyMDI2MTAxMi4wIKXMDSoASAFQAw%3D%3D"
                 target="_blank"

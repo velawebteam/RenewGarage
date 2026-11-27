@@ -19,6 +19,7 @@ export default defineConfig(({mode}) => {
       rollupOptions: {
         input: {
           main: path.resolve(__dirname, 'index.html'),
+          avisoLegal: path.resolve(__dirname, 'aviso-legal/index.html'),
           privacidade: path.resolve(__dirname, 'privacidade/index.html'),
           termos: path.resolve(__dirname, 'termos/index.html'),
           cookies: path.resolve(__dirname, 'cookies/index.html'),
